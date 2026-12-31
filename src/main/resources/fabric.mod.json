@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "neonvisual",
+  "version": "${version}",
+  "name": "NeonVisual",
+  "description": "FOV, China Hat, TargetHUD. No GPU errors.",
+  "authors": ["VOVA"],
+  "license": "All rights reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.neonvisual.NeonVisual"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21",
+    "fabric-api": "*"
+  }
+}
